@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.0, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/market-this/issues/new/choose).
+> **Version 0.1.1, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/market-this/issues/new/choose).
 
 A go-to-market skill for owners and makers who want more customers without hiring an agency. It runs a structured interview, scores the go-to-market on ten pillars, finds the weakest one and fixes that first, then builds the positioning, the channel and distribution strategy, a 90-day plan with a content calendar, a brand brief and a one-file dashboard.
 

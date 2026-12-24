@@ -8,7 +8,7 @@
 | The strategy is clear, but a specific text is weak (landing page, sales email, post) | **Copywrite Me**: interview, scorecard and rewrite per channel. |
 | Both | Finish the strategy here, then hand off. |
 
-If the other skill is not installed, continue here at a basic level and say so. Install: https://github.com/Jockkie/jockkie-studio
+If the other skill is not installed, continue here at a basic level and say so. Install: https://github.com/Jockkie/consult-anything or https://github.com/Jockkie/copywrite-me
 
 ## Escalation signals
 
