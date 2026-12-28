@@ -4,7 +4,7 @@
 
 *Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
 
-> **Version 0.1.1, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/market-this/issues/new/choose).
+> **Version 0.1.2, beta.** Tested in Claude; built to the specification of the other platforms but not yet tested there. See [Platform status](#platform-status), and please [report what you find](https://github.com/Jockkie/market-this/issues/new/choose).
 
 A go-to-market skill for owners and makers who want more customers without hiring an agency. It runs a structured interview, scores the go-to-market on ten pillars, finds the weakest one and fixes that first, then builds the positioning, the channel and distribution strategy, a 90-day plan with a content calendar, a brand brief and a one-file dashboard.
 
@@ -102,8 +102,10 @@ April Dunford's positioning, jobs to be done, the Bullseye method (Gabriel Weinb
 
 | Skill | For |
 |-------|-----|
-| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
+| [Forge](https://github.com/Jockkie/forge-skill) | Anyone whose agent should read first and guess less |
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
 | [Copywrite Me](https://github.com/Jockkie/copywrite-me) | Anyone who needs a text that sells |
+| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
 | [Find My Ikigai](https://github.com/Jockkie/find-my-ikigai) | Anyone looking for what makes life worth living |
 | [Align My Astro](https://github.com/Jockkie/align-my-astro) | Anyone who likes a daily reflection |
 
@@ -116,6 +118,8 @@ The skill refers you to the right type of professional when a problem needs one.
 - Website: https://www.jockkie.com
 - Email: info@jockkie.com
 - The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## License
 

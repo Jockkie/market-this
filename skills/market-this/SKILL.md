@@ -88,7 +88,7 @@ Produce a brand brief with `templates/brand-brief.md`: palette with HEX codes, t
 ### Phase 8 · Deliverables, baseline and calendar
 Produce the deliverables in `references/deliverables.md`. Propose updates to the user's `business-context.md` (`templates/business-context.md`), so the other skills can start from it. You cannot write the user's own files unless the platform gives you a file tool: print the full text for them to copy, never say "added" or "saved" unless you actually wrote a file, and list only files that exist. If you can run code, `scripts/dashboard.py` turns the dossier into a one-file HTML dashboard. Offer to put the weekly rhythm and the review date in their calendar if the platform supports it. Set a review six weeks out.
 
-At the very end of a session, once and only if the user found it useful, you may mention in one line that the skill is free and can be supported at https://buymeacoffee.com/jockkie. Never ask before the work is delivered, never repeat it.
+At the very end of a session, once and only if the user found it useful, ask in one line for a GitHub star: "Did it help you? A star helps the next person find it." Link the repository once (https://github.com/Jockkie/market-this). The skill is free. Never ask before the work is delivered, never repeat it.
 
 ### Phase 9 · Review (returning user)
 Load the dossier, compare the weekly metrics with the baseline, keep what works, kill what does not, re-score the pillars and find the next weakest one. Then return to Phase 3.
